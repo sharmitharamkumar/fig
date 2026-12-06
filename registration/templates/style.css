@@ -1,0 +1,156 @@
+.event-registration {
+  background-color: #f5f3ff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.event-registration .text-wrapper {
+  position: absolute;
+  top: 51px;
+  left: 177px;
+  width: 1125px;
+  font-family: "Jacques Francois-Regular", Helvetica;
+  font-weight: 400;
+  color: #5b3cc4;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.event-registration .JOIN-US-FOR-AN {
+  position: absolute;
+  top: 229px;
+  left: 9px;
+  font-family: "Jacques Francois-Regular", Helvetica;
+  font-weight: 400;
+  color: #666666;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.event-registration .rectangle {
+  position: absolute;
+  top: 313px;
+  left: 372px;
+  width: 620px;
+  height: 535px;
+}
+
+.event-registration .div {
+  position: absolute;
+  top: 557px;
+  left: 416px;
+  font-family: "Itim-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.event-registration .text-wrapper-2 {
+  position: absolute;
+  top: 379px;
+  left: 591px;
+  font-family: "Itim-Regular", Helvetica;
+  font-weight: 400;
+  color: #5b3cc4;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.event-registration .text-wrapper-3 {
+  position: absolute;
+  top: 458px;
+  left: 416px;
+  font-family: "Itim-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.event-registration .img {
+  position: absolute;
+  top: 498px;
+  left: 416px;
+  width: 243px;
+  height: 28px;
+}
+
+.event-registration .rectangle-2 {
+  position: absolute;
+  top: 613px;
+  left: 416px;
+  width: 243px;
+  height: 29px;
+}
+
+.event-registration .text-wrapper-4 {
+  position: absolute;
+  top: 463px;
+  left: 722px;
+  font-family: "Itim-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.event-registration .rectangle-3 {
+  position: absolute;
+  top: 498px;
+  left: 722px;
+  width: 234px;
+  height: 28px;
+}
+
+.event-registration .text-wrapper-5 {
+  position: absolute;
+  top: 564px;
+  left: 722px;
+  font-family: "Itim-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.event-registration .rectangle-4 {
+  position: absolute;
+  top: 613px;
+  left: 722px;
+  width: 234px;
+  height: 29px;
+}
+
+.event-registration .rectangle-5 {
+  position: absolute;
+  top: 729px;
+  left: 553px;
+  width: 239px;
+  height: 50px;
+}
+
+.event-registration .text-wrapper-6 {
+  position: absolute;
+  top: 743px;
+  left: 616px;
+  font-family: "Jersey 25-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
